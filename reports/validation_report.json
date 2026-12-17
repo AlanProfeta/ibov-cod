@@ -1,0 +1,139 @@
+{
+  "database": "data\\local\\t3-evidencia\\ibov.sqlite3",
+  "generated_at": "2026-12-17T16:52:27.563457Z",
+  "cutoffs": {
+    "pit": "2027-01-31T02:59:59.999999Z",
+    "revised": "2027-01-31T02:59:59.999999Z"
+  },
+  "checks": {
+    "CHK01": {
+      "title": "Calendário",
+      "summary": "pit 15/15 | revised 15/15",
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "pit": {
+          "expected": 15,
+          "recorded": 15,
+          "missing": [],
+          "extra": []
+        },
+        "revised": {
+          "expected": 15,
+          "recorded": 15,
+          "missing": [],
+          "extra": []
+        }
+      },
+      "status": "PASS"
+    },
+    "CHK02": {
+      "title": "Rebalanceamento",
+      "summary": "2 transições",
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "pit": [
+          "2027-01-04"
+        ],
+        "revised": [
+          "2027-01-04"
+        ]
+      },
+      "status": "PASS"
+    },
+    "CHK03": {
+      "title": "Patrimônio",
+      "summary": "30 fechamentos, tolerância 1e-6",
+      "errors": [],
+      "warnings": [
+        "28 quocientes brutos fora de 1e-6 antes de arredondar a 2 casas. Desvio bruto máximo 0.00496489 pt"
+      ],
+      "metrics": {
+        "rows": 30,
+        "tolerance": "0.000001",
+        "max_published_difference": "0",
+        "max_raw_difference": "0.00496489468405215646940822467402206619859579",
+        "raw_above_tolerance": 28
+      },
+      "status": "WARN"
+    },
+    "CHK04": {
+      "title": "Isolamento PIT",
+      "summary": "15 fechamentos PIT",
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "rows": 15
+      },
+      "status": "PASS"
+    },
+    "CHK05": {
+      "title": "Idempotência",
+      "summary": "SHA-256 antes/depois iguais",
+      "errors": [],
+      "warnings": [],
+      "metrics": {
+        "before": {
+          "pipeline_state": "3a74d35523e25864b9a7797fb6b40d82c6a16e9bcc3c08e027acdc536a61288d",
+          "index_eod": "d0e5a6db1d51e078512af00d55dc0ae923814eeb9dc10e1ecf3d2fc260edd408"
+        },
+        "cutoffs": {
+          "pit": "2027-01-31T02:59:59.999999Z",
+          "revised": "2027-01-31T02:59:59.999999Z"
+        },
+        "after": {
+          "pipeline_state": "3a74d35523e25864b9a7797fb6b40d82c6a16e9bcc3c08e027acdc536a61288d",
+          "index_eod": "d0e5a6db1d51e078512af00d55dc0ae923814eeb9dc10e1ecf3d2fc260edd408"
+        }
+      },
+      "status": "PASS"
+    },
+    "CHK06": {
+      "title": "Tracking error",
+      "summary": "diferenças absolutas por visão",
+      "errors": [],
+      "warnings": [
+        "Referência posterior ao pregão, comparação ex post [['2026-12-15', '2027-01-06']]",
+        "pit: há diferença em relação à referência",
+        "pit: calendário sem cobertura comprovada de 2027-01-07 a 2027-01-30",
+        "revised: calendário sem cobertura comprovada de 2027-01-07 a 2027-01-30",
+        "Fontes sintéticas. Sem cobertura comprovada do IBOV real."
+      ],
+      "metrics": {
+        "pit": {
+          "compared": 15,
+          "expected": 15,
+          "missing": [],
+          "published_after_eod": [
+            [
+              "2026-12-15",
+              "2027-01-06"
+            ]
+          ],
+          "mean_abs_points": "175.99133333333333333333333333333333333333333333333",
+          "max_abs_points": "204.32",
+          "mean_abs_bps": "13.880590594666709728236292929986671048682833408724",
+          "max_abs_bps": "16.016539171710047055813094895811055354198032880999"
+        },
+        "revised": {
+          "compared": 15,
+          "expected": 15,
+          "missing": [],
+          "published_after_eod": [
+            [
+              "2026-12-15",
+              "2027-01-06"
+            ]
+          ],
+          "mean_abs_points": "0",
+          "max_abs_points": "0",
+          "mean_abs_bps": "0",
+          "max_abs_bps": "0"
+        }
+      },
+      "status": "WARN"
+    }
+  },
+  "status": "WARN"
+}

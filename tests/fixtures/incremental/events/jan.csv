@@ -1,0 +1,6 @@
+event_id,revision_id,instrument_id,event_type,ex_date,effective_date,amount,ratio,status
+DIV02,r1,P1,dividend,2027-01-04,2027-01-04,0.60,,confirmed
+JCP01,r1,P1,jcp,2027-01-04,2027-01-04,0.20,,confirmed
+SPL01,r1,P1,split,2027-01-04,2027-01-04,,2,confirmed
+JCP02,r1,V1,jcp,2027-01-04,2027-01-04,0.30,,confirmed
+OUT01,r1,O1,delisting,2027-01-04,2027-01-04,,,confirmed

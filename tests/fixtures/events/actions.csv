@@ -1,0 +1,7 @@
+event_id,revision_id,instrument_id,event_type,ex_date,effective_date,amount,ratio,status,published_at
+DIV01,r1,P1,dividend,2024-06-06,2024-06-06,0.6200,,confirmed,2024-06-03T21:30:00Z
+DIV01,r2,P1,dividend,2024-06-06,2024-06-06,0.6250,,confirmed,2024-06-12T22:00:00Z
+SPL01,r1,I1,split,2024-06-10,2024-06-10,,2,confirmed,2024-06-05T21:30:00Z
+OUT01,r1,O1,delisting,2024-06-10,2024-06-10,,,confirmed,2024-05-31T14:00:00Z
+JCP01,r1,V1,jcp,2024-06-10,2024-06-10,0.3301,,confirmed,2024-06-06T13:00:00Z
+JCP02,r1,I1,jcp,2024-06-14,2024-06-14,0.015,,confirmed,

@@ -1,0 +1,4 @@
+index_id,effective_from,effective_to,revision_id,portfolio_type,instrument_id,theoretical_quantity,official_weight
+IBOV,2027-01-04,,jan,final,P1,2200000,
+IBOV,2027-01-04,,jan,final,V1,900000,
+IBOV,2027-01-04,,jan,final,I1,1000000,

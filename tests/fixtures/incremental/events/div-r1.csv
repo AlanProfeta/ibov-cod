@@ -1,0 +1,2 @@
+event_id,revision_id,instrument_id,event_type,ex_date,effective_date,amount,ratio,status
+DIV01,r1,V1,dividend,2026-12-15,2026-12-15,0.30,,confirmed

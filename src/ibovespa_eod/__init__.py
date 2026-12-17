@@ -1,0 +1,1 @@
+"""Reconstrução do Ibovespa EOD."""
